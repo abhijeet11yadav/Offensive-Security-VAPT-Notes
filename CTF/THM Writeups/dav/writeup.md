@@ -39,8 +39,10 @@ Run a port and service scan against the target machine:
 ```bash
 nmap -sC -sV -oN nmap_scan.txt <TARGET-IP>
 ```
-
+![Project Screenshot](images/2.png)
 * **Result:** Only **Port 80 (HTTP)** is open, running an Apache web server.
+
+![Project Screenshot](images/3.png)
 * Visiting `http://<TARGET-IP>/` in the browser displays the **default Apache2 Ubuntu page**.
 
 ---
