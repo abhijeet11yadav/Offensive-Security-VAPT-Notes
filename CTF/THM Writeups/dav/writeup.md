@@ -1,10 +1,5 @@
 # 🚩 TryHackMe: Dav — CTF Writeup
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-9fef00?style=flat-square&labelColor=111111)
-![Platform](https://img.shields.io/badge/Platform-TryHackMe-9fef00?style=flat-square&labelColor=111111)
-![Type](https://img.shields.io/badge/Category-Boot2Root-9fef00?style=flat-square&labelColor=111111)
-![Author](https://img.shields.io/badge/By-abhijeet11yadav-9fef00?style=flat-square&labelColor=111111)
-# 🚩 TryHackMe: Dav — CTF Writeup
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-9fef00?style=flat-square&labelColor=111111)
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-9fef00?style=flat-square&labelColor=111111)
