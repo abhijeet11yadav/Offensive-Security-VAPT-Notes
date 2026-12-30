@@ -90,7 +90,7 @@ I downloaded the **Pentestmonkey PHP reverse shell** (`shell.php`), updated the 
 ```text
 dav:/webdav/> put shell.php
 ```
-
+![Project Screenshot](images/10.png)
 ---
 
 ### 8. Catching the Reverse Shell
@@ -105,9 +105,11 @@ Then, I visited the uploaded file in the browser:
 ```text
 http://<TARGET-IP>/webdav/shell.php
 ```
+![Project Screenshot](images/11.png)
 
 This triggered the payload and granted a reverse shell on the target machine. *(Optional: stabilized the shell using Python PTY: `python3 -c 'import pty; pty.spawn("/bin/bash")'`)*
 
+![Project Screenshot](images/12.png)
 ---
 
 ### 9. Capturing the User Flag (`user.txt`)
@@ -117,6 +119,7 @@ Navigating through the user's home directory, I located and read the user flag:
 cat /home/<user>/user.txt
 ```
 
+![Project Screenshot](images/13.png)
 ---
 
 ### 10. Privilege Escalation & Root Flag (`root.txt`)
@@ -133,6 +136,7 @@ Using that, I read the root flag directly:
 ```bash
 sudo /bin/cat /root/root.txt
 ```
+![Project Screenshot](images/14.png)
 
 🚩 **Box Rooted!**
 
