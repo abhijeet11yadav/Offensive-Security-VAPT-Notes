@@ -56,7 +56,7 @@ gobuster dir -u http://<TARGET-IP>/ -w /usr/share/wordlists/dirb/common.txt
 
 * **Result:** Found an interesting directory: **`/webdav`**.
 * Visiting `http://<TARGET-IP>/webdav/` prompts for **user authentication** (Basic Auth login box).
-
+![Project Screenshot](images/5.png)
 ---
 
 ### 4. Researching WebDAV
@@ -69,7 +69,7 @@ Searching for default WebDAV credentials led to a list of commonly used username
 
 * **Username:** `wampp`
 * **Password:** `xampp`
-
+![Project Screenshot](images/8.png)
 ---
 
 ### 6. Connecting with `cadaver`
@@ -80,6 +80,7 @@ cadaver http://<TARGET-IP>/webdav/
 ```
 
 Enter `wampp` as the username and `xampp` as the password when prompted. This gives direct access to upload files to the `/webdav` directory.
+![Project Screenshot](images/9.png)
 
 ---
 
