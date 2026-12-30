@@ -1,6 +1,7 @@
 # 🚩 TryHackMe: Dav — CTF Writeup
 
-![Alt text](CTF/THM Writeups/dav/images/1.png).
+![Project Screenshot](images/1.png)
+
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-9fef00?style=flat-square&labelColor=111111)
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-9fef00?style=flat-square&labelColor=111111)
 ![Type](https://img.shields.io/badge/Category-Boot2Root-9fef00?style=flat-square&labelColor=111111)
